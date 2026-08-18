@@ -1,0 +1,91 @@
+export const QUESTIONS = [
+    // --- Quant: Percentage ---
+    {
+        id: "q-pct-001",
+        subject: "quant",
+        topic: "q-percentage",
+        subtopic: "Basic percentage",
+        question: "If 20% of a = b, then b% of 20 is the same as:",
+        options: ["4% of a", "5% of a", "20% of a", "None of these"],
+        correctAnswer: 0,
+        explanation: "20% of a = b  =>  0.2a = b\nb% of 20 = (b/100) * 20 = (0.2a / 100) * 20 = 4a / 100 = 4% of a.",
+        difficulty: "easy",
+        exam: "IBPS PO",
+        year: 2023,
+        source: "Previous Year",
+        marks: 1,
+        negativeMarks: 0.25,
+        tags: ["concept"]
+    },
+    {
+        id: "q-pct-002",
+        subject: "quant",
+        topic: "q-percentage",
+        subtopic: "Percentage increase/decrease",
+        question: "The price of sugar increases by 20%. By what percentage must a housewife reduce the consumption of sugar so that the expenditure on sugar remains the same?",
+        options: ["16.66%", "20%", "25%", "15%"],
+        correctAnswer: 0,
+        explanation: "Reduction % = [r / (100 + r)] * 100 = [20 / 120] * 100 = 100 / 6 = 16.66%.",
+        difficulty: "medium",
+        exam: "SBI PO",
+        year: 2022,
+        source: "Previous Year",
+        marks: 1,
+        negativeMarks: 0.25,
+        tags: ["formula"]
+    },
+    // --- Quant: Profit & Loss ---
+    {
+        id: "q-pl-001",
+        subject: "quant",
+        topic: "q-profit-loss",
+        subtopic: "Cost price",
+        question: "A man sold an article for Rs. 161, gaining 1/6th of his outlay. Find the cost price of the article.",
+        options: ["Rs. 130", "Rs. 138", "Rs. 140", "Rs. 150"],
+        correctAnswer: 1,
+        explanation: "Let CP be x. Gain = x/6. SP = x + x/6 = 7x/6. \n7x/6 = 161 => x = (161 * 6) / 7 = 138.",
+        difficulty: "medium",
+        exam: "IBPS Clerk",
+        year: 2023,
+        source: "Practice",
+        marks: 1,
+        negativeMarks: 0.25,
+        tags: []
+    },
+    // --- Reasoning: Syllogism ---
+    {
+        id: "r-syl-001",
+        subject: "reasoning",
+        topic: "r-syllogism",
+        subtopic: "Basic",
+        question: "Statements:\nSome cats are dogs.\nNo dog is a cow.\n\nConclusions:\nI. Some cats are not cows.\nII. Some cows are cats.",
+        options: ["Only conclusion I follows", "Only conclusion II follows", "Either I or II follows", "Neither I nor II follows", "Both I and II follow"],
+        correctAnswer: 0,
+        explanation: "Cats that are dogs can never be cows. So, 'Some cats are not cows' is definitely true. The relation between remaining cats and cows is unknown, so II does not follow.",
+        difficulty: "medium",
+        exam: "SBI PO",
+        year: 2021,
+        source: "Previous Year",
+        marks: 1,
+        negativeMarks: 0.25,
+        tags: ["logic"]
+    },
+    // --- English: Grammar ---
+    {
+        id: "e-gr-001",
+        subject: "english",
+        topic: "e-grammar",
+        subtopic: "Subject-Verb Agreement",
+        question: "Identify the segment that contains a grammatical error: \nNeither the manager nor the employees was aware of the new policy.",
+        options: ["Neither the manager", "nor the employees", "was aware of", "the new policy"],
+        correctAnswer: 2,
+        explanation: "In 'neither... nor' constructions, the verb agrees with the noun closest to it. Here, 'employees' is plural, so the verb should be 'were' instead of 'was'.",
+        difficulty: "easy",
+        exam: "IBPS PO",
+        year: 2024,
+        source: "Practice",
+        marks: 1,
+        negativeMarks: 0.25,
+        tags: ["grammar"]
+    }
+];
